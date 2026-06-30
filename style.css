@@ -1,0 +1,68 @@
+/* Estilo das letras (as caixas da palavra) */
+.letter-box {
+    width: 50px;
+    height: 50px;
+    border: 3px solid #333;
+    background-color: #f8f9fa;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 4px;
+    border-radius: 8px;
+    text-transform: uppercase;
+    color: #0d6efd;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Estilo do cubo (Dica visual) */
+#cubo img {
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+    max-width: 200px;
+}
+
+/* Sistema de bombas (tentativas) */
+.bomb-icon {
+    width: 45px;
+    height: 45px;
+    transition: all 0.4s ease;
+    filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.2));
+}
+
+.bomb-hidden {
+    opacity: 0;
+    transform: scale(0);
+}
+
+/* Animações */
+.anim-pop { 
+    animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.3); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Estilização Geral do Body */
+body { 
+    background-color: #f8f9fa; 
+    min-height: 100vh;
+}
+
+/* Estilização do container de dicas lateral */
+#dicas-container {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+/* Ajuste para o Modal de Resultado */
+.z-index-3000 { 
+    z-index: 3000 !important; 
+}
